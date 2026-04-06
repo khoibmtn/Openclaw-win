@@ -1,4 +1,7 @@
 .openclaw/
+state/
 MEMORY.md
 USER.md
 memory/
+*.log
+*.tmp
